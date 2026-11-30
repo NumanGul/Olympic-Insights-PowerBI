@@ -53,3 +53,14 @@ VAR HostAvg = [Avg Medals as Host]
 VAR NonHostAvg = AVERAGEX(FILTER('Fact_Medal_Tally', 'Fact_Medal_Tally'[Is Host] = "Non-Host"), 'Fact_Medal_Tally'[total])
 RETURN
 DIVIDE(HostAvg - NonHostAvg, NonHostAvg, 0)
+
+
+## 📸 Dashboard Preview
+
+![Page 1](olympic Games data cleaned_page-1.jpg)
+![Page 2](olympic Games data cleaned_page-2.jpg)
+![Page 3](olympic Games data cleaned_page-3.jpg)
+![Page 4](olympic Games data cleaned_page-4.jp)
+![Page 5](olympic Games data cleaned_page-5.jp)
+![Page 6](olympic Games data cleaned_page-6.jp)
+![Data Model](data_model.png.png)
