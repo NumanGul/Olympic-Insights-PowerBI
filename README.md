@@ -55,12 +55,17 @@ RETURN
 DIVIDE(HostAvg - NonHostAvg, NonHostAvg, 0)
 
 
+DIVIDE(HostAvg - NonHostAvg, NonHostAvg, 0)
+```
+
+---
+
 ## 📸 Dashboard Preview
 
-![Page 1](olympic Games data cleaned_page-1.jpg)
-![Page 2](olympic Games data cleaned_page-2.jpg)
-![Page 3](olympic Games data cleaned_page-3.jpg)
-![Page 4](olympic Games data cleaned_page-4.jp)
-![Page 5](olympic Games data cleaned_page-5.jp)
-![Page 6](olympic Games data cleaned_page-6.jp)
+![Page 1](<olympic Games data cleaned_page-1.jpg>)
+![Page 2](<olympic Games data cleaned_page-2.jpg>)
+![Page 3](<olympic Games data cleaned_page-3.jpg>)
+![Page 4](<olympic Games data cleaned_page-4.jpg>)
+![Page 5](<olympic Games data cleaned_page-5.jpg>)
+![Page 6](<olympic Games data cleaned_page-6.jpg>)
 ![Data Model](data_model.png.png)
